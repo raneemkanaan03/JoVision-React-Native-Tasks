@@ -1,8 +1,8 @@
 import React from 'react';
-import Task21 from './Tasks/Task21';
+import Task22 from './Tasks/Task22';
 
 function App() {
-  return <Task21 />;
+  return <Task22 />;
 }
 
 export default App;
